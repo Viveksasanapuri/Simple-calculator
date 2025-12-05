@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="webpage">
+        <div class="full-container">
+            <div class="container">
+                <center>
+                        <div class="input">
+                        <input type="text" class="value" id="value" pattern="[0-9+-/*]+" required>
+                    </div>
+                </center>
+                <div class="buttons">
+                    <div class="clear"><button id="clr-btn">C</button></div>
+                    <div class="delete"><button id="del-btn">DEL</button></div>
+                    <div class="equalto"><button id="eql-btn">=</button></div>
+
+                </div>
+                <div class="buttons">
+                    <div class="one number"><button id="one-btn" onclick="one()">1</button></div>
+                    <div class="two number"><button id="two-btn" onclick="two()">2</button></div>
+                    <div class="three number"><button id="three-btn" onclick="three()">3</button></div>
+                </div>
+                <div class="buttons">
+                    <div class="four number"><button id="four-btn" onclick="four()">4</button></div>
+                    <div class="five number"><button id="five-btn" onclick="five()">5</button></div>
+                    <div class="six number"><button id="six-btn"onclick="six()">6</button></div>
+                </div>
+                <div class="buttons">
+                    <div class="seven number"><button id="seven-btn"onclick="seven()">7</button></div>
+                    <div class="eight number"><button id="eight-btn" onclick="eight()">8</button></div>
+                    <div class="nine number"><button id="nine-btn" onclick="nine()">9</button></div>
+                </div>
+                <div class="buttons">
+                    <div class="zero"><button id="zero-btn" onclick="zero()">0</button></div>
+                    <div class="plus"><button id="plus-btn">+</button></div>
+                    <div class="subtract"><button id="sub-btn">-</button></div>
+                </div>
+                <div class="buttons">
+                    <div class="multiply"><button id="mul-btn">X</button></div>
+                    <div class="division"><button id="div-btn">/</button></div>
+                    <div class="dot"><button id="dot-btn">.</button></div>
+                </div>
+                    
+            </div>
+        </div>
+    </div>
+    <script src="./index.js"></script>
+</body>
+</html>

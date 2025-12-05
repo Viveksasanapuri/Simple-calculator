@@ -1,0 +1,64 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: linear-gradient(45deg,rgba(131, 19, 242),rgba(93,26,237));
+    height: 100vh;
+    width: 100vw;
+}
+.container{
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  left:50%;
+  top: 50%;
+  transform: translate(-50%,-50%);
+  height: 90%;
+  width: 40%;
+  position: fixed;
+}
+.input input{
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    border: 10px soild whitesmoke;
+    background-color: rgb(252,248,235);
+    border-radius: 20px;
+    width:35rem;
+    margin-top: 2rem;
+}
+.buttons{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.buttons button{
+    background-color: rgb(142,193,245);
+    margin: 10%;
+    padding: 11%;
+    border: 3px solid white;
+    border-radius: 20px;
+    width: 66%;
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.delete button{
+    background-color: rgb(242,80,102);
+    border: 3px solid rgb(247,156,168);
+}
+.clear button{
+    background-color: black;
+    color: white;
+}
+.equalto button{
+    background-color: black;
+    color: white;
+}
